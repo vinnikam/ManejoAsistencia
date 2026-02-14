@@ -4,7 +4,7 @@ import datos.Estudiante;
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
-    public static void main(String[] abc) {
+    public static void mainx(String[] abc) {
         // 1542 LUNA ROJAS
         Estudiante elestud = new Estudiante();
         elestud.codigo = 1542;

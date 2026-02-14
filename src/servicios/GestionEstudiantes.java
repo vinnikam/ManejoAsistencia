@@ -27,7 +27,13 @@ public class GestionEstudiantes {
 
     }
     public void imprimirListaGeneral(){
+        System.out.println(" LISTA GENERAL ");
+        System.out.println(" - - -- - - -- - - - ");
+        System.out.println(" codigo   |  nombre  | apellido   ");
 
+        for (Estudiante estudiante: estudiantes){
+            System.out.println(estudiante.codigo+ "  | "+ estudiante.nombre +" | "+ estudiante.apellido);
+        }
     }
     public void imprimirListaAsistencia(){
 

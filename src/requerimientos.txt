@@ -15,6 +15,6 @@ las asistencias sobre el total de dias de clase.
     2/2/2026 ASISTIO
     5/2/2026 NO ASISTIO
 
-5. Adicionar un estudiante a la lista con los datos código, nombre y apellido.
+5. Adicionar un estudiante a la lista con los datos código, nombre y apellido. OK
 
 
