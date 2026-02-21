@@ -1,10 +1,12 @@
 package datos;
 
+import java.util.ArrayList;
+
 public class Estudiante {
     public long codigo;
     public String nombre;
     public String apellido;
-    public Asistencia[] asistencias;
+    public ArrayList<Asistencia> asistencias = new ArrayList<>();
 
     @Override
     public String toString() {

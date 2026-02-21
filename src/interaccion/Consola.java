@@ -20,6 +20,13 @@ public class Consola {
         return cadena;
 
     }
+    public String leerCaracter(String mensaje){
+        Scanner sc = new Scanner(System.in);
+        System.out.print(mensaje+" : ");
+        String cadena = sc.next();
+        return cadena;
+
+    }
     public Date leerFecha(String mensaje){
         String fechaS = this.leerCadena(mensaje);
         Utilidades util = new Utilidades();
