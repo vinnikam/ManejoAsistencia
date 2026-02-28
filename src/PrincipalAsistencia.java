@@ -1,6 +1,7 @@
 import interaccion.Consola;
 import servicios.GestionEstudiantes;
 
+import java.time.LocalDate;
 import java.util.Date;
 
 public class PrincipalAsistencia {
@@ -31,7 +32,7 @@ public class PrincipalAsistencia {
                     break;
                 case 2:
                     long codigoEst = consola.leerNumero("Digite su código");
-                    Date lafecha = consola.leerFecha("Digite fecha de asistencia formato dd/MM/yyyy");
+                    LocalDate lafecha = consola.leerFechaLD("Digite fecha de asistencia formato dd/MM/yyyy");
                     gestion.adicionarAsistencia(codigoEst,lafecha);
                     break;
                 case 3:

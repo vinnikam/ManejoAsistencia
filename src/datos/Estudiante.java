@@ -10,6 +10,14 @@ public class Estudiante {
 
     @Override
     public String toString() {
-        return "El estudiante código "+codigo+ "se llama "+nombre+" "+apellido;
+        String info = "Estudiante { "+codigo+ " nombre "+nombre+" "+apellido+" }\n";
+        for(Asistencia asistencia: asistencias){
+            info += asistencia;
+        }
+        return info;
+    }
+    public void adicionarAsistencia(Asistencia asistencia){
+        asistencias.add(asistencia);
+
     }
 }

@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="utilidadArchivos">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/src/libs/utilidadArchivos.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
